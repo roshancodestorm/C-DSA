@@ -266,6 +266,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0145-binary-tree-postorder-traversal](https://github.com/roshancodestorm/C-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/roshancodestorm/C-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/roshancodestorm/C-DSA/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0173-binary-search-tree-iterator) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -468,6 +469,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0129-sum-root-to-leaf-numbers](https://github.com/roshancodestorm/C-DSA/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/roshancodestorm/C-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/roshancodestorm/C-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/roshancodestorm/C-DSA/tree/master/0199-binary-tree-right-side-view) |
 ## Binary Tree
 |  |
@@ -497,6 +499,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0129-sum-root-to-leaf-numbers](https://github.com/roshancodestorm/C-DSA/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/roshancodestorm/C-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/roshancodestorm/C-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/roshancodestorm/C-DSA/tree/master/0199-binary-tree-right-side-view) |
 ## Sliding Window
 |  |
@@ -591,6 +594,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0099-recover-binary-search-tree](https://github.com/roshancodestorm/C-DSA/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/roshancodestorm/C-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/roshancodestorm/C-DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0173-binary-search-tree-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0173-binary-search-tree-iterator) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -696,6 +700,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0146-lru-cache](https://github.com/roshancodestorm/C-DSA/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/roshancodestorm/C-DSA/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0173-binary-search-tree-iterator) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -712,4 +717,8 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0177-nth-highest-salary](https://github.com/roshancodestorm/C-DSA/tree/master/0177-nth-highest-salary) |
 | [0178-rank-scores](https://github.com/roshancodestorm/C-DSA/tree/master/0178-rank-scores) |
 | [0180-consecutive-numbers](https://github.com/roshancodestorm/C-DSA/tree/master/0180-consecutive-numbers) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
