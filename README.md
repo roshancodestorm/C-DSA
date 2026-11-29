@@ -545,6 +545,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0025-reverse-nodes-in-k-group](https://github.com/roshancodestorm/C-DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/roshancodestorm/C-DSA/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/roshancodestorm/C-DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/roshancodestorm/C-DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/roshancodestorm/C-DSA/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
