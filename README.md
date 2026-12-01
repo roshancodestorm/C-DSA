@@ -412,6 +412,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0187-repeated-dna-sequences](https://github.com/roshancodestorm/C-DSA/tree/master/0187-repeated-dna-sequences) |
 | [0190-reverse-bits](https://github.com/roshancodestorm/C-DSA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/roshancodestorm/C-DSA/tree/master/0191-number-of-1-bits) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/roshancodestorm/C-DSA/tree/master/0201-bitwise-and-of-numbers-range) |
 ## Depth-First Search
 |  |
 | ------- |
