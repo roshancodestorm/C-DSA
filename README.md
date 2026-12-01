@@ -117,6 +117,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0165-compare-version-numbers](https://github.com/roshancodestorm/C-DSA/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/roshancodestorm/C-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/roshancodestorm/C-DSA/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -161,6 +162,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0166-fraction-to-recurring-decimal](https://github.com/roshancodestorm/C-DSA/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/roshancodestorm/C-DSA/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/roshancodestorm/C-DSA/tree/master/0187-repeated-dna-sequences) |
+| [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
 ## Matrix
 |  |
 | ------- |
@@ -322,6 +324,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0171-excel-sheet-column-number](https://github.com/roshancodestorm/C-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/roshancodestorm/C-DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/roshancodestorm/C-DSA/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
 ## String
 |  |
 | ------- |
@@ -696,6 +699,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0141-linked-list-cycle](https://github.com/roshancodestorm/C-DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
 ## Design
 |  |
 | ------- |
