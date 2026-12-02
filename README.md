@@ -95,6 +95,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0200-number-of-islands](https://github.com/roshancodestorm/C-DSA/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/roshancodestorm/C-DSA/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0212-word-search-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -184,6 +185,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0130-surrounded-regions](https://github.com/roshancodestorm/C-DSA/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/roshancodestorm/C-DSA/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/roshancodestorm/C-DSA/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0212-word-search-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -207,6 +209,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0126-word-ladder-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/roshancodestorm/C-DSA/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0140-word-break-ii) |
+| [0212-word-search-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0212-word-search-ii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -378,6 +381,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0179-largest-number](https://github.com/roshancodestorm/C-DSA/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/roshancodestorm/C-DSA/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/roshancodestorm/C-DSA/tree/master/0205-isomorphic-strings) |
+| [0212-word-search-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0212-word-search-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -652,6 +656,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0139-word-break](https://github.com/roshancodestorm/C-DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0140-word-break-ii) |
+| [0212-word-search-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0212-word-search-ii) |
 ## Brute-Force Search
 |  |
 | ------- |
