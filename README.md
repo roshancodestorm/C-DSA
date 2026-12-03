@@ -101,6 +101,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0216-combination-sum-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/roshancodestorm/C-DSA/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
+| [0219-contains-duplicate-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0219-contains-duplicate-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -174,6 +175,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/roshancodestorm/C-DSA/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/roshancodestorm/C-DSA/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0219-contains-duplicate-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -536,6 +538,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0076-minimum-window-substring](https://github.com/roshancodestorm/C-DSA/tree/master/0076-minimum-window-substring) |
 | [0187-repeated-dna-sequences](https://github.com/roshancodestorm/C-DSA/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0219-contains-duplicate-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0219-contains-duplicate-ii) |
 ## Manacher
 |  |
 | ------- |
