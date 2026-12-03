@@ -100,6 +100,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0215-kth-largest-element-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/roshancodestorm/C-DSA/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
 ## Two Pointers
 |  |
 | ------- |
@@ -314,6 +315,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0179-largest-number](https://github.com/roshancodestorm/C-DSA/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/roshancodestorm/C-DSA/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
 ## Math
 |  |
 | ------- |
@@ -405,6 +407,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0190-reverse-bits](https://github.com/roshancodestorm/C-DSA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/roshancodestorm/C-DSA/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
 ## Simulation
 |  |
 | ------- |
@@ -647,6 +650,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/roshancodestorm/C-DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
 ## Merge Sort
 |  |
 | ------- |
@@ -788,4 +792,20 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0215-kth-largest-element-in-an-array) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
+## Segment Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
+## Sweep Line
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
+## Ordered Set
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
 <!---LeetCode Topics End-->
