@@ -110,6 +110,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0239-sliding-window-maximum](https://github.com/roshancodestorm/C-DSA/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -150,6 +151,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/roshancodestorm/C-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -186,6 +188,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0217-contains-duplicate](https://github.com/roshancodestorm/C-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 ## Matrix
 |  |
 | ------- |
@@ -333,6 +336,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
@@ -361,6 +365,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0189-rotate-array](https://github.com/roshancodestorm/C-DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/roshancodestorm/C-DSA/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -458,6 +463,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0191-number-of-1-bits](https://github.com/roshancodestorm/C-DSA/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/roshancodestorm/C-DSA/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0260-single-number-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 ## Depth-First Search
 |  |
 | ------- |
