@@ -111,6 +111,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0240-search-a-2d-matrix-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/roshancodestorm/C-DSA/tree/master/0274-h-index) |
 ## Two Pointers
 |  |
 | ------- |
@@ -337,6 +338,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0220-contains-duplicate-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/roshancodestorm/C-DSA/tree/master/0274-h-index) |
 ## Math
 |  |
 | ------- |
@@ -851,4 +853,8 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/roshancodestorm/C-DSA/tree/master/0239-sliding-window-maximum) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/roshancodestorm/C-DSA/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
