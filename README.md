@@ -114,6 +114,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0274-h-index](https://github.com/roshancodestorm/C-DSA/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/roshancodestorm/C-DSA/tree/master/0283-move-zeroes) |
+| [0284-peeking-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0284-peeking-iterator) |
 ## Two Pointers
 |  |
 | ------- |
@@ -776,6 +777,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0146-lru-cache](https://github.com/roshancodestorm/C-DSA/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/roshancodestorm/C-DSA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0173-binary-search-tree-iterator) |
+| [0284-peeking-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0284-peeking-iterator) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -803,6 +805,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0173-binary-search-tree-iterator) |
+| [0284-peeking-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0284-peeking-iterator) |
 ## Enumeration
 |  |
 | ------- |
