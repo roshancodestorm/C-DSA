@@ -113,6 +113,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/roshancodestorm/C-DSA/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0275-h-index-ii) |
+| [0283-move-zeroes](https://github.com/roshancodestorm/C-DSA/tree/master/0283-move-zeroes) |
 ## Two Pointers
 |  |
 | ------- |
@@ -138,6 +139,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/roshancodestorm/C-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/roshancodestorm/C-DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/roshancodestorm/C-DSA/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
