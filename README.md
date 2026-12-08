@@ -115,6 +115,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0275-h-index-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/roshancodestorm/C-DSA/tree/master/0283-move-zeroes) |
 | [0284-peeking-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0284-peeking-iterator) |
+| [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -141,6 +142,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0189-rotate-array](https://github.com/roshancodestorm/C-DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/roshancodestorm/C-DSA/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -158,6 +160,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0240-search-a-2d-matrix-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0275-h-index-ii) |
+| [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -471,6 +474,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0201-bitwise-and-of-numbers-range](https://github.com/roshancodestorm/C-DSA/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0260-single-number-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -738,6 +742,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/roshancodestorm/C-DSA/tree/master/0164-maximum-gap) |
+| [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Counting
 |  |
 | ------- |
@@ -771,6 +776,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0141-linked-list-cycle](https://github.com/roshancodestorm/C-DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Design
 |  |
 | ------- |
