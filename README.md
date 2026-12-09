@@ -117,6 +117,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0284-peeking-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0284-peeking-iterator) |
 | [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0289-game-of-life](https://github.com/roshancodestorm/C-DSA/tree/master/0289-game-of-life) |
+| [0300-longest-increasing-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0300-longest-increasing-subsequence) |
 ## Two Pointers
 |  |
 | ------- |
@@ -162,6 +163,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0275-h-index-ii) |
 | [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0300-longest-increasing-subsequence) |
 ## Hash Table
 |  |
 | ------- |
@@ -296,6 +298,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0198-house-robber](https://github.com/roshancodestorm/C-DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/roshancodestorm/C-DSA/tree/master/0221-maximal-square) |
+| [0300-longest-increasing-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0300-longest-increasing-subsequence) |
 ## Stack
 |  |
 | ------- |
@@ -873,4 +876,8 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0274-h-index](https://github.com/roshancodestorm/C-DSA/tree/master/0274-h-index) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
