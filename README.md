@@ -121,6 +121,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0303-range-sum-query-immutable](https://github.com/roshancodestorm/C-DSA/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/roshancodestorm/C-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/roshancodestorm/C-DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -304,6 +305,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0221-maximal-square](https://github.com/roshancodestorm/C-DSA/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/roshancodestorm/C-DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
 ## Stack
 |  |
 | ------- |
@@ -386,6 +388,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/roshancodestorm/C-DSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
+| [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
 ## String
 |  |
 | ------- |
