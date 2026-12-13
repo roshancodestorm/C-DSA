@@ -123,6 +123,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/roshancodestorm/C-DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/roshancodestorm/C-DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0318-maximum-product-of-word-lengths](https://github.com/roshancodestorm/C-DSA/tree/master/0318-maximum-product-of-word-lengths) |
 ## Two Pointers
 |  |
 | ------- |
@@ -440,6 +441,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0187-repeated-dna-sequences](https://github.com/roshancodestorm/C-DSA/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/roshancodestorm/C-DSA/tree/master/0205-isomorphic-strings) |
 | [0212-word-search-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0212-word-search-ii) |
+| [0318-maximum-product-of-word-lengths](https://github.com/roshancodestorm/C-DSA/tree/master/0318-maximum-product-of-word-lengths) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -492,6 +494,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0260-single-number-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
+| [0318-maximum-product-of-word-lengths](https://github.com/roshancodestorm/C-DSA/tree/master/0318-maximum-product-of-word-lengths) |
 ## Depth-First Search
 |  |
 | ------- |
