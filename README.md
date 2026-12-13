@@ -124,6 +124,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/roshancodestorm/C-DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0318-maximum-product-of-word-lengths](https://github.com/roshancodestorm/C-DSA/tree/master/0318-maximum-product-of-word-lengths) |
+| [0321-create-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0321-create-maximum-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -151,6 +152,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0202-happy-number](https://github.com/roshancodestorm/C-DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/roshancodestorm/C-DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
+| [0321-create-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0321-create-maximum-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -326,12 +328,14 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0150-evaluate-reverse-polish-notation](https://github.com/roshancodestorm/C-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/roshancodestorm/C-DSA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/roshancodestorm/C-DSA/tree/master/0173-binary-search-tree-iterator) |
+| [0321-create-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0321-create-maximum-number) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/roshancodestorm/C-DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/roshancodestorm/C-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0085-maximal-rectangle) |
+| [0321-create-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0321-create-maximum-number) |
 ## Greedy
 |  |
 | ------- |
@@ -342,6 +346,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0134-gas-station](https://github.com/roshancodestorm/C-DSA/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/roshancodestorm/C-DSA/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/roshancodestorm/C-DSA/tree/master/0179-largest-number) |
+| [0321-create-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0321-create-maximum-number) |
 ## Sorting
 |  |
 | ------- |
