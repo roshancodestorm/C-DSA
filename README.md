@@ -125,6 +125,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0315-count-of-smaller-numbers-after-self](https://github.com/roshancodestorm/C-DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0318-maximum-product-of-word-lengths](https://github.com/roshancodestorm/C-DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0321-create-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0321-create-maximum-number) |
+| [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
 ## Two Pointers
 |  |
 | ------- |
@@ -311,6 +312,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0300-longest-increasing-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/roshancodestorm/C-DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
+| [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
 ## Stack
 |  |
 | ------- |
@@ -710,6 +712,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0133-clone-graph](https://github.com/roshancodestorm/C-DSA/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/roshancodestorm/C-DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/roshancodestorm/C-DSA/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -911,4 +914,12 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/roshancodestorm/C-DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
