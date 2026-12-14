@@ -126,6 +126,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0318-maximum-product-of-word-lengths](https://github.com/roshancodestorm/C-DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0321-create-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0321-create-maximum-number) |
 | [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
+| [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -349,6 +350,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0135-candy](https://github.com/roshancodestorm/C-DSA/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/roshancodestorm/C-DSA/tree/master/0179-largest-number) |
 | [0321-create-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0321-create-maximum-number) |
+| [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -369,6 +371,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0229-majority-element-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/roshancodestorm/C-DSA/tree/master/0274-h-index) |
+| [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 ## Math
 |  |
 | ------- |
@@ -466,6 +469,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
 | [0240-search-a-2d-matrix-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/roshancodestorm/C-DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -874,6 +878,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 ## Binary Indexed Tree
 |  |
 | ------- |
