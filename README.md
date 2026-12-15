@@ -129,6 +129,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 | [0327-count-of-range-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0327-count-of-range-sum) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0330-patching-array](https://github.com/roshancodestorm/C-DSA/tree/master/0330-patching-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -356,6 +357,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0179-largest-number](https://github.com/roshancodestorm/C-DSA/tree/master/0179-largest-number) |
 | [0321-create-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0321-create-maximum-number) |
 | [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
+| [0330-patching-array](https://github.com/roshancodestorm/C-DSA/tree/master/0330-patching-array) |
 ## Sorting
 |  |
 | ------- |
