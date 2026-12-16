@@ -130,6 +130,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0327-count-of-range-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0327-count-of-range-sum) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0330-patching-array](https://github.com/roshancodestorm/C-DSA/tree/master/0330-patching-array) |
+| [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 ## Two Pointers
 |  |
 | ------- |
@@ -379,6 +380,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/roshancodestorm/C-DSA/tree/master/0274-h-index) |
 | [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
+| [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 ## Math
 |  |
 | ------- |
@@ -459,6 +461,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0205-isomorphic-strings](https://github.com/roshancodestorm/C-DSA/tree/master/0205-isomorphic-strings) |
 | [0212-word-search-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0212-word-search-ii) |
 | [0318-maximum-product-of-word-lengths](https://github.com/roshancodestorm/C-DSA/tree/master/0318-maximum-product-of-word-lengths) |
+| [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -540,6 +543,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0199-binary-tree-right-side-view](https://github.com/roshancodestorm/C-DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/roshancodestorm/C-DSA/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -735,6 +739,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0215-kth-largest-element-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
 | [0239-sliding-window-maximum](https://github.com/roshancodestorm/C-DSA/tree/master/0239-sliding-window-maximum) |
+| [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 ## Merge Sort
 |  |
 | ------- |
@@ -816,6 +821,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0133-clone-graph](https://github.com/roshancodestorm/C-DSA/tree/master/0133-clone-graph) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -952,4 +958,16 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
+## Eulerian Path
+|  |
+| ------- |
+| [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 <!---LeetCode Topics End-->
