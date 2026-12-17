@@ -132,6 +132,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0330-patching-array](https://github.com/roshancodestorm/C-DSA/tree/master/0330-patching-array) |
 | [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 | [0334-increasing-triplet-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0334-increasing-triplet-subsequence) |
+| [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
 ## Two Pointers
 |  |
 | ------- |
@@ -413,6 +414,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0204-count-primes](https://github.com/roshancodestorm/C-DSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
+| [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
 ## String
 |  |
 | ------- |
@@ -773,6 +775,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/roshancodestorm/C-DSA/tree/master/0149-max-points-on-a-line) |
+| [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
 ## Euclidean Algorithm
 |  |
 | ------- |
