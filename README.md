@@ -133,6 +133,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 | [0334-increasing-triplet-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0334-increasing-triplet-subsequence) |
 | [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
+| [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Two Pointers
 |  |
 | ------- |
@@ -219,6 +220,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0219-contains-duplicate-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Matrix
 |  |
 | ------- |
@@ -384,6 +386,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0274-h-index](https://github.com/roshancodestorm/C-DSA/tree/master/0274-h-index) |
 | [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 | [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
+| [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Math
 |  |
 | ------- |
@@ -485,6 +488,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0315-count-of-smaller-numbers-after-self](https://github.com/roshancodestorm/C-DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 | [0327-count-of-range-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0327-count-of-range-sum) |
+| [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Simulation
 |  |
 | ------- |
@@ -744,6 +748,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
 | [0239-sliding-window-maximum](https://github.com/roshancodestorm/C-DSA/tree/master/0239-sliding-window-maximum) |
 | [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
+| [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Merge Sort
 |  |
 | ------- |
@@ -789,6 +794,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0164-maximum-gap](https://github.com/roshancodestorm/C-DSA/tree/master/0164-maximum-gap) |
 | [0220-contains-duplicate-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0220-contains-duplicate-iii) |
+| [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Radix Sort
 |  |
 | ------- |
@@ -803,6 +809,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0169-majority-element](https://github.com/roshancodestorm/C-DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -903,6 +910,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
+| [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 ## Binary Indexed Tree
 |  |
 | ------- |
