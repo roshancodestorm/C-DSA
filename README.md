@@ -134,6 +134,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0334-increasing-triplet-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0334-increasing-triplet-subsequence) |
 | [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 ## Two Pointers
 |  |
 | ------- |
@@ -183,6 +184,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0300-longest-increasing-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/roshancodestorm/C-DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0327-count-of-range-sum) |
+| [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 ## Hash Table
 |  |
 | ------- |
@@ -325,6 +327,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
 | [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 ## Stack
 |  |
 | ------- |
@@ -387,6 +390,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 | [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 ## Math
 |  |
 | ------- |
@@ -951,6 +955,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0334-increasing-triplet-subsequence) |
+| [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 ## Treap
 |  |
 | ------- |
