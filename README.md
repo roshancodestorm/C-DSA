@@ -135,6 +135,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
+| [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 ## Two Pointers
 |  |
 | ------- |
@@ -328,6 +329,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
+| [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 ## Stack
 |  |
 | ------- |
@@ -391,6 +393,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
+| [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 ## Math
 |  |
 | ------- |
@@ -422,6 +425,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
 | [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
+| [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 ## String
 |  |
 | ------- |
