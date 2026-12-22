@@ -136,6 +136,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/roshancodestorm/C-DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 ## Two Pointers
 |  |
 | ------- |
@@ -757,6 +758,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0239-sliding-window-maximum](https://github.com/roshancodestorm/C-DSA/tree/master/0239-sliding-window-maximum) |
 | [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/roshancodestorm/C-DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 ## Merge Sort
 |  |
 | ------- |
