@@ -138,6 +138,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/roshancodestorm/C-DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0377-combination-sum-iv](https://github.com/roshancodestorm/C-DSA/tree/master/0377-combination-sum-iv) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -188,6 +189,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0315-count-of-smaller-numbers-after-self](https://github.com/roshancodestorm/C-DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0327-count-of-range-sum) |
 | [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -249,6 +251,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0289-game-of-life](https://github.com/roshancodestorm/C-DSA/tree/master/0289-game-of-life) |
 | [0304-range-sum-query-2d-immutable](https://github.com/roshancodestorm/C-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Backtracking
 |  |
 | ------- |
@@ -397,6 +400,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Math
 |  |
 | ------- |
@@ -761,6 +765,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/roshancodestorm/C-DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Merge Sort
 |  |
 | ------- |
