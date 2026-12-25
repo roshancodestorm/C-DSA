@@ -140,6 +140,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0377-combination-sum-iv](https://github.com/roshancodestorm/C-DSA/tree/master/0377-combination-sum-iv) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
+| [0393-utf-8-validation](https://github.com/roshancodestorm/C-DSA/tree/master/0393-utf-8-validation) |
 ## Two Pointers
 |  |
 | ------- |
@@ -543,6 +544,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/roshancodestorm/C-DSA/tree/master/0318-maximum-product-of-word-lengths) |
+| [0393-utf-8-validation](https://github.com/roshancodestorm/C-DSA/tree/master/0393-utf-8-validation) |
 ## Depth-First Search
 |  |
 | ------- |
