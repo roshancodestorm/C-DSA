@@ -139,6 +139,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/roshancodestorm/C-DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0377-combination-sum-iv](https://github.com/roshancodestorm/C-DSA/tree/master/0377-combination-sum-iv) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 ## Two Pointers
 |  |
 | ------- |
@@ -228,6 +229,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0229-majority-element-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 ## Matrix
 |  |
 | ------- |
@@ -433,6 +435,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0313-super-ugly-number](https://github.com/roshancodestorm/C-DSA/tree/master/0313-super-ugly-number) |
 | [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
 | [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
+| [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 ## String
 |  |
 | ------- |
@@ -798,6 +801,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/roshancodestorm/C-DSA/tree/master/0149-max-points-on-a-line) |
 | [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
+| [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -944,6 +948,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/roshancodestorm/C-DSA/tree/master/0218-the-skyline-problem) |
+| [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 ## Ordered Set
 |  |
 | ------- |
