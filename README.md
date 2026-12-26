@@ -142,6 +142,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/roshancodestorm/C-DSA/tree/master/0393-utf-8-validation) |
 | [0396-rotate-function](https://github.com/roshancodestorm/C-DSA/tree/master/0396-rotate-function) |
+| [0403-frog-jump](https://github.com/roshancodestorm/C-DSA/tree/master/0403-frog-jump) |
 ## Two Pointers
 |  |
 | ------- |
@@ -341,6 +342,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 | [0377-combination-sum-iv](https://github.com/roshancodestorm/C-DSA/tree/master/0377-combination-sum-iv) |
 | [0396-rotate-function](https://github.com/roshancodestorm/C-DSA/tree/master/0396-rotate-function) |
+| [0403-frog-jump](https://github.com/roshancodestorm/C-DSA/tree/master/0403-frog-jump) |
 ## Stack
 |  |
 | ------- |
