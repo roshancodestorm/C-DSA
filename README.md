@@ -141,6 +141,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/roshancodestorm/C-DSA/tree/master/0393-utf-8-validation) |
+| [0396-rotate-function](https://github.com/roshancodestorm/C-DSA/tree/master/0396-rotate-function) |
 ## Two Pointers
 |  |
 | ------- |
@@ -339,6 +340,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 | [0377-combination-sum-iv](https://github.com/roshancodestorm/C-DSA/tree/master/0377-combination-sum-iv) |
+| [0396-rotate-function](https://github.com/roshancodestorm/C-DSA/tree/master/0396-rotate-function) |
 ## Stack
 |  |
 | ------- |
@@ -437,6 +439,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0335-self-crossing](https://github.com/roshancodestorm/C-DSA/tree/master/0335-self-crossing) |
 | [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 | [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
+| [0396-rotate-function](https://github.com/roshancodestorm/C-DSA/tree/master/0396-rotate-function) |
 ## String
 |  |
 | ------- |
