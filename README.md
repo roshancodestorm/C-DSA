@@ -145,6 +145,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0403-frog-jump](https://github.com/roshancodestorm/C-DSA/tree/master/0403-frog-jump) |
 | [0406-queue-reconstruction-by-height](https://github.com/roshancodestorm/C-DSA/tree/master/0406-queue-reconstruction-by-height) |
 | [0407-trapping-rain-water-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0407-trapping-rain-water-ii) |
+| [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -196,6 +197,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0327-count-of-range-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0327-count-of-range-sum) |
 | [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -346,6 +348,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0377-combination-sum-iv](https://github.com/roshancodestorm/C-DSA/tree/master/0377-combination-sum-iv) |
 | [0396-rotate-function](https://github.com/roshancodestorm/C-DSA/tree/master/0396-rotate-function) |
 | [0403-frog-jump](https://github.com/roshancodestorm/C-DSA/tree/master/0403-frog-jump) |
+| [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
 ## Stack
 |  |
 | ------- |
@@ -385,6 +388,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0324-wiggle-sort-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0324-wiggle-sort-ii) |
 | [0330-patching-array](https://github.com/roshancodestorm/C-DSA/tree/master/0330-patching-array) |
 | [0334-increasing-triplet-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0334-increasing-triplet-subsequence) |
+| [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
 ## Sorting
 |  |
 | ------- |
@@ -939,6 +943,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0238-product-of-array-except-self](https://github.com/roshancodestorm/C-DSA/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/roshancodestorm/C-DSA/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/roshancodestorm/C-DSA/tree/master/0304-range-sum-query-2d-immutable) |
+| [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
 ## Quickselect
 |  |
 | ------- |
