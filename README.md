@@ -144,6 +144,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0396-rotate-function](https://github.com/roshancodestorm/C-DSA/tree/master/0396-rotate-function) |
 | [0403-frog-jump](https://github.com/roshancodestorm/C-DSA/tree/master/0403-frog-jump) |
 | [0406-queue-reconstruction-by-height](https://github.com/roshancodestorm/C-DSA/tree/master/0406-queue-reconstruction-by-height) |
+| [0407-trapping-rain-water-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0407-trapping-rain-water-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -258,6 +259,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0304-range-sum-query-2d-immutable](https://github.com/roshancodestorm/C-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0407-trapping-rain-water-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0407-trapping-rain-water-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -767,6 +769,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0200-number-of-islands](https://github.com/roshancodestorm/C-DSA/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0407-trapping-rain-water-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0407-trapping-rain-water-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -778,6 +781,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/roshancodestorm/C-DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0407-trapping-rain-water-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0407-trapping-rain-water-ii) |
 ## Merge Sort
 |  |
 | ------- |
