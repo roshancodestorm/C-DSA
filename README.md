@@ -146,6 +146,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0406-queue-reconstruction-by-height](https://github.com/roshancodestorm/C-DSA/tree/master/0406-queue-reconstruction-by-height) |
 | [0407-trapping-rain-water-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0407-trapping-rain-water-ii) |
 | [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
+| [0413-arithmetic-slices](https://github.com/roshancodestorm/C-DSA/tree/master/0413-arithmetic-slices) |
 ## Two Pointers
 |  |
 | ------- |
@@ -349,6 +350,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0396-rotate-function](https://github.com/roshancodestorm/C-DSA/tree/master/0396-rotate-function) |
 | [0403-frog-jump](https://github.com/roshancodestorm/C-DSA/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
+| [0413-arithmetic-slices](https://github.com/roshancodestorm/C-DSA/tree/master/0413-arithmetic-slices) |
 ## Stack
 |  |
 | ------- |
@@ -661,6 +663,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0219-contains-duplicate-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/roshancodestorm/C-DSA/tree/master/0220-contains-duplicate-iii) |
 | [0239-sliding-window-maximum](https://github.com/roshancodestorm/C-DSA/tree/master/0239-sliding-window-maximum) |
+| [0413-arithmetic-slices](https://github.com/roshancodestorm/C-DSA/tree/master/0413-arithmetic-slices) |
 ## Manacher
 |  |
 | ------- |
