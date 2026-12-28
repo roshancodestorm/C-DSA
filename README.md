@@ -148,6 +148,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
 | [0413-arithmetic-slices](https://github.com/roshancodestorm/C-DSA/tree/master/0413-arithmetic-slices) |
 | [0414-third-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0414-third-maximum-number) |
+| [0416-partition-equal-subset-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0416-partition-equal-subset-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -352,6 +353,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0403-frog-jump](https://github.com/roshancodestorm/C-DSA/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
 | [0413-arithmetic-slices](https://github.com/roshancodestorm/C-DSA/tree/master/0413-arithmetic-slices) |
+| [0416-partition-equal-subset-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0416-partition-equal-subset-sum) |
 ## Stack
 |  |
 | ------- |
@@ -1008,6 +1010,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/roshancodestorm/C-DSA/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -1032,4 +1035,8 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/roshancodestorm/C-DSA/tree/master/0332-reconstruct-itinerary) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
