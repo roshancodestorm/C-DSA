@@ -147,6 +147,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0407-trapping-rain-water-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0407-trapping-rain-water-ii) |
 | [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
 | [0413-arithmetic-slices](https://github.com/roshancodestorm/C-DSA/tree/master/0413-arithmetic-slices) |
+| [0414-third-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0414-third-maximum-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -418,6 +419,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0406-queue-reconstruction-by-height](https://github.com/roshancodestorm/C-DSA/tree/master/0406-queue-reconstruction-by-height) |
+| [0414-third-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0414-third-maximum-number) |
 ## Math
 |  |
 | ------- |
