@@ -150,6 +150,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0414-third-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/roshancodestorm/C-DSA/tree/master/0417-pacific-atlantic-water-flow) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -241,6 +242,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0268-missing-number](https://github.com/roshancodestorm/C-DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Matrix
 |  |
 | ------- |
@@ -566,6 +568,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0287-find-the-duplicate-number](https://github.com/roshancodestorm/C-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/roshancodestorm/C-DSA/tree/master/0318-maximum-product-of-word-lengths) |
 | [0393-utf-8-validation](https://github.com/roshancodestorm/C-DSA/tree/master/0393-utf-8-validation) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -820,6 +823,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0139-word-break](https://github.com/roshancodestorm/C-DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/roshancodestorm/C-DSA/tree/master/0212-word-search-ii) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Brute-Force Search
 |  |
 | ------- |
