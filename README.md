@@ -151,6 +151,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0416-partition-equal-subset-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/roshancodestorm/C-DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0436-find-right-interval](https://github.com/roshancodestorm/C-DSA/tree/master/0436-find-right-interval) |
 ## Two Pointers
 |  |
 | ------- |
@@ -203,6 +204,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0354-russian-doll-envelopes](https://github.com/roshancodestorm/C-DSA/tree/master/0354-russian-doll-envelopes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
+| [0436-find-right-interval](https://github.com/roshancodestorm/C-DSA/tree/master/0436-find-right-interval) |
 ## Hash Table
 |  |
 | ------- |
@@ -426,6 +428,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/roshancodestorm/C-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0406-queue-reconstruction-by-height](https://github.com/roshancodestorm/C-DSA/tree/master/0406-queue-reconstruction-by-height) |
 | [0414-third-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0414-third-maximum-number) |
+| [0436-find-right-interval](https://github.com/roshancodestorm/C-DSA/tree/master/0436-find-right-interval) |
 ## Math
 |  |
 | ------- |
