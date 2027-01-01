@@ -152,6 +152,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0417-pacific-atlantic-water-flow](https://github.com/roshancodestorm/C-DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0436-find-right-interval](https://github.com/roshancodestorm/C-DSA/tree/master/0436-find-right-interval) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -245,6 +246,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0347-top-k-frequent-elements](https://github.com/roshancodestorm/C-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Matrix
 |  |
 | ------- |
@@ -429,6 +431,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0406-queue-reconstruction-by-height](https://github.com/roshancodestorm/C-DSA/tree/master/0406-queue-reconstruction-by-height) |
 | [0414-third-maximum-number](https://github.com/roshancodestorm/C-DSA/tree/master/0414-third-maximum-number) |
 | [0436-find-right-interval](https://github.com/roshancodestorm/C-DSA/tree/master/0436-find-right-interval) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Math
 |  |
 | ------- |
