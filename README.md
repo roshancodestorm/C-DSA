@@ -153,6 +153,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0436-find-right-interval](https://github.com/roshancodestorm/C-DSA/tree/master/0436-find-right-interval) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0446-arithmetic-slices-ii-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 ## Two Pointers
 |  |
 | ------- |
@@ -362,6 +363,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0410-split-array-largest-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0410-split-array-largest-sum) |
 | [0413-arithmetic-slices](https://github.com/roshancodestorm/C-DSA/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/roshancodestorm/C-DSA/tree/master/0416-partition-equal-subset-sum) |
+| [0446-arithmetic-slices-ii-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 ## Stack
 |  |
 | ------- |
