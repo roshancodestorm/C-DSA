@@ -155,6 +155,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0442-find-all-duplicates-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0447-number-of-boomerangs](https://github.com/roshancodestorm/C-DSA/tree/master/0447-number-of-boomerangs) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -250,6 +251,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0447-number-of-boomerangs](https://github.com/roshancodestorm/C-DSA/tree/master/0447-number-of-boomerangs) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Matrix
 |  |
 | ------- |
