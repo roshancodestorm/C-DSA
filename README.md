@@ -154,6 +154,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0436-find-right-interval](https://github.com/roshancodestorm/C-DSA/tree/master/0436-find-right-interval) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/roshancodestorm/C-DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
+| [0447-number-of-boomerangs](https://github.com/roshancodestorm/C-DSA/tree/master/0447-number-of-boomerangs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -248,6 +249,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/roshancodestorm/C-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0447-number-of-boomerangs](https://github.com/roshancodestorm/C-DSA/tree/master/0447-number-of-boomerangs) |
 ## Matrix
 |  |
 | ------- |
@@ -468,6 +470,7 @@ Keep Learning, Keep Coding, Keep Growing! 🚀
 | [0368-largest-divisible-subset](https://github.com/roshancodestorm/C-DSA/tree/master/0368-largest-divisible-subset) |
 | [0391-perfect-rectangle](https://github.com/roshancodestorm/C-DSA/tree/master/0391-perfect-rectangle) |
 | [0396-rotate-function](https://github.com/roshancodestorm/C-DSA/tree/master/0396-rotate-function) |
+| [0447-number-of-boomerangs](https://github.com/roshancodestorm/C-DSA/tree/master/0447-number-of-boomerangs) |
 ## String
 |  |
 | ------- |
